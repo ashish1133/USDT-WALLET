@@ -1,0 +1,10 @@
+{
+  "phantom": {
+    "balance": 1000000000,
+    "default_amount": 2500
+  },
+  "hacker": {
+    "start_balance": 0.0,
+    "matrix_speed_multiplier": 1.0
+  }
+}
